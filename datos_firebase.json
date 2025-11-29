@@ -1,0 +1,98 @@
+[
+  {
+    "MI BASE DE DATOS ESCOLAR": NaN,
+    "Unnamed: 1": NaN,
+    "Unnamed: 2": NaN,
+    "Unnamed: 3": NaN,
+    "Unnamed: 4": NaN,
+    "Unnamed: 5": NaN
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": "ID",
+    "Unnamed: 1": "NOMBRE",
+    "Unnamed: 2": "APELLIDO",
+    "Unnamed: 3": "PARENTESCO",
+    "Unnamed: 4": "NUMTEL",
+    "Unnamed: 5": "CORREO O RED SOCIAL"
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": 1,
+    "Unnamed: 1": "Juan",
+    "Unnamed: 2": "Chaires",
+    "Unnamed: 3": "amigo",
+    "Unnamed: 4": 4427893902,
+    "Unnamed: 5": "juanitopistolas@gmail.com"
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": 2,
+    "Unnamed: 1": "Noé",
+    "Unnamed: 2": "Pérez",
+    "Unnamed: 3": "amigo",
+    "Unnamed: 4": 4422367492,
+    "Unnamed: 5": "kawasakinoe@gmailcom"
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": 3,
+    "Unnamed: 1": "Adam",
+    "Unnamed: 2": "Zamudio",
+    "Unnamed: 3": "amigo",
+    "Unnamed: 4": 4425362181,
+    "Unnamed: 5": "Bummjunadi@gmail.com"
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": 4,
+    "Unnamed: 1": "santiago",
+    "Unnamed: 2": "Rubio",
+    "Unnamed: 3": "novio",
+    "Unnamed: 4": 4423726654,
+    "Unnamed: 5": "shadyrubio@gmail.com"
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": 5,
+    "Unnamed: 1": "María",
+    "Unnamed: 2": "Bello",
+    "Unnamed: 3": "amiga",
+    "Unnamed: 4": 4425647903,
+    "Unnamed: 5": "aguadehorchata@gmail.com"
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": 6,
+    "Unnamed: 1": "Fátima",
+    "Unnamed: 2": "Torres",
+    "Unnamed: 3": "Mamá",
+    "Unnamed: 4": 4427895427,
+    "Unnamed: 5": "Torresbeatriz@gmail.com"
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": 7,
+    "Unnamed: 1": "José",
+    "Unnamed: 2": "Gumesindo",
+    "Unnamed: 3": "papá",
+    "Unnamed: 4": 4423242526,
+    "Unnamed: 5": "josegus@gmail.com"
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": 8,
+    "Unnamed: 1": "Emiliano",
+    "Unnamed: 2": "Torres",
+    "Unnamed: 3": "hermano",
+    "Unnamed: 4": 4425378537,
+    "Unnamed: 5": "emili04@gmail.com"
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": 9,
+    "Unnamed: 1": "Diego",
+    "Unnamed: 2": "Sanchéz",
+    "Unnamed: 3": "amigo",
+    "Unnamed: 4": 4425364856,
+    "Unnamed: 5": "dinoextint@gmail.com"
+  },
+  {
+    "MI BASE DE DATOS ESCOLAR": 10,
+    "Unnamed: 1": "Sergio",
+    "Unnamed: 2": "Servín",
+    "Unnamed: 3": "amigo",
+    "Unnamed: 4": 4423764598,
+    "Unnamed: 5": "no@gmail.com"
+  }
+]
